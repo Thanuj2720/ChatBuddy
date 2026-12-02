@@ -1,0 +1,173 @@
+[
+  {
+    "question": "What are your business hours?",
+    "answer": "Our customer support team is available Monday through Friday from 8:00 AM to 8:00 PM EST, and Saturdays from 9:00 AM to 5:00 PM EST. Our automated assistant is available 24/7.",
+    "category": "General"
+  },
+  {
+    "question": "How can I contact customer support?",
+    "answer": "You can reach us by email at support@chatbuddy.example.com, via telephone at 1-800-555-CHAT during business hours, or escalate directly within this chat application.",
+    "category": "General"
+  },
+  {
+    "question": "How can I track my order?",
+    "answer": "Go to 'My Orders' in your account navigation or click the tracking link in your order confirmation email to view real-time shipping updates.",
+    "category": "Orders"
+  },
+  {
+    "question": "How do I cancel my order?",
+    "answer": "Orders can be cancelled within 60 minutes of checkout from your Order History screen. If the order has already shipped, you may return it upon arrival.",
+    "category": "Orders"
+  },
+  {
+    "question": "My order hasn't arrived. What should I do?",
+    "answer": "Please review the carrier tracking link sent to your email. If your package is delayed by more than 48 hours past the estimated arrival, contact human support for an inquiry.",
+    "category": "Orders"
+  },
+  {
+    "question": "Can I modify the items in an order after placing it?",
+    "answer": "Once placed, individual items cannot be modified. You may cancel within 60 minutes and place a new order, or contact customer care immediately.",
+    "category": "Orders"
+  },
+  {
+    "question": "How long does standard delivery take?",
+    "answer": "Standard delivery takes between 3 to 5 business days within the continental United States.",
+    "category": "Shipping"
+  },
+  {
+    "question": "Do you offer expedited or next-day shipping?",
+    "answer": "Yes, we offer Express Shipping (1–2 business days) and Next-Day delivery on eligible products when ordered before 1:00 PM EST.",
+    "category": "Shipping"
+  },
+  {
+    "question": "Do you ship internationally?",
+    "answer": "Yes, we deliver to over 60 countries. International shipping options, estimated customs duties, and transit times (typically 7–14 days) are displayed at checkout.",
+    "category": "Shipping"
+  },
+  {
+    "question": "Do you offer free shipping?",
+    "answer": "Yes! All domestic orders totaling $50 or more receive free standard shipping automatically.",
+    "category": "Shipping"
+  },
+  {
+    "question": "What is your return policy?",
+    "answer": "We accept returns of unused, undamaged items in original packaging within 30 days of delivery. Prepaid return labels are provided.",
+    "category": "Returns & Refunds"
+  },
+  {
+    "question": "Can I get a refund for a returned item?",
+    "answer": "Yes. Once our fulfillment center receives and inspects the return (3-5 business days), a full refund is issued back to your original payment method.",
+    "category": "Returns & Refunds"
+  },
+  {
+    "question": "Who pays for return shipping fees?",
+    "answer": "Standard domestic returns utilize our prepaid shipping label with no additional fee for store credit or warranty exchanges.",
+    "category": "Returns & Refunds"
+  },
+  {
+    "question": "What payment methods do you accept?",
+    "answer": "We accept major credit cards (Visa, MasterCard, American Express, Discover), PayPal, Apple Pay, Google Pay, and Klarna financing.",
+    "category": "Payments"
+  },
+  {
+    "question": "Why was my payment declined?",
+    "answer": "Common causes include mismatched billing zip codes, expired cards, or protective bank security blocks. Check with your bank or try PayPal.",
+    "category": "Payments"
+  },
+  {
+    "question": "Is my payment information secure?",
+    "answer": "Yes. All transactions are encrypted via 256-bit SSL and processed directly through PCI-DSS Level 1 compliant financial payment gateways.",
+    "category": "Payments"
+  },
+  {
+    "question": "How can I reset my account password?",
+    "answer": "Click 'Forgot Password' on the sign-in screen and submit your email. A secure, time-limited reset link will be sent to your inbox.",
+    "category": "Account"
+  },
+  {
+    "question": "How do I update my email or shipping address?",
+    "answer": "Log into your account, click on your profile avatar, and select 'Account Settings' to update addresses, names, and contact preferences.",
+    "category": "Account"
+  },
+  {
+    "question": "Do your products come with a warranty?",
+    "answer": "Yes, all our manufactured items come with a comprehensive 1-year limited warranty covering factory defects and workmanship issues.",
+    "category": "General"
+  },
+  {
+    "question": "How can I apply a discount or coupon code?",
+    "answer": "In your shopping cart or during checkout, locate the 'Promo Code' input box, enter your promotional code, and click 'Apply'.",
+    "category": "Payments"
+  },
+  {
+    "question": "How do I download an invoice or receipt for my order?",
+    "answer": "Open 'My Orders' in your account, select the order you need, and click 'Download Invoice (PDF)' to save a copy for your records.",
+    "category": "Payments"
+  },
+  {
+    "question": "Do you offer gift cards or store credit?",
+    "answer": "Yes! Digital gift cards are available in denominations from $10 to $500 and never expire. Store credit from returns is automatically linked to your account.",
+    "category": "Payments"
+  },
+  {
+    "question": "How do I delete or deactivate my account?",
+    "answer": "Go to 'Account Settings' > 'Privacy & Security' and select 'Request Account Deletion'. Your personal data will be removed in accordance with our privacy policy.",
+    "category": "Account"
+  },
+  {
+    "question": "Can I enable two-factor authentication (2FA)?",
+    "answer": "Yes. Visit 'Account Settings' > 'Security' to enable 2FA using an authenticator app or SMS verification for extra protection.",
+    "category": "Security & Privacy"
+  },
+  {
+    "question": "How is my personal data protected?",
+    "answer": "We encrypt all sensitive data in transit (TLS 1.3) and at rest, never sell customer data to third parties, and comply with GDPR and CCPA standards.",
+    "category": "Security & Privacy"
+  },
+  {
+    "question": "What should I do if I received the wrong or a damaged item?",
+    "answer": "Please take a photo of the item and packaging, then contact support or escalate your chat with your order number. We will arrange a free replacement or full refund immediately.",
+    "category": "Returns & Refunds"
+  },
+  {
+    "question": "Can I exchange an item for a different size or color?",
+    "answer": "Yes! Start a return from 'My Orders' and choose 'Instant Exchange'. Your replacement ships as soon as the return label is scanned by the carrier.",
+    "category": "Returns & Refunds"
+  },
+  {
+    "question": "How do I leave a product review?",
+    "answer": "After your order is delivered, visit the product page or click the review link in your delivery confirmation email to rate and review your purchase.",
+    "category": "General"
+  },
+  {
+    "question": "Do you offer bulk or business discounts?",
+    "answer": "Yes, orders of 10 or more units qualify for tiered business pricing. Contact our sales team via support@chatbuddy.example.com for a custom quote.",
+    "category": "General"
+  },
+  {
+    "question": "What if a product I want is out of stock?",
+    "answer": "Click 'Notify Me When Available' on the product page and enter your email. We will alert you as soon as inventory is restocked.",
+    "category": "Orders"
+  },
+  {
+    "question": "Can I ship my order to a P.O. Box or APO/FPO address?",
+    "answer": "Standard shipping supports P.O. Boxes and APO/FPO military addresses. Express and Next-Day shipping require a physical street address.",
+    "category": "Shipping"
+  },
+  {
+    "question": "How do I troubleshoot login or website loading issues?",
+    "answer": "Try clearing your browser cache, disabling ad-blockers for our domain, or signing in from an incognito window. If the issue persists, escalate to our technical support team.",
+    "category": "Technical Support"
+  },
+  {
+    "question": "Is there a mobile app available?",
+    "answer": "ChatBuddy works seamlessly in any mobile or desktop browser as a responsive web app—no separate download is required.",
+    "category": "Technical Support"
+  },
+  {
+    "question": "How do I manage my email notification preferences?",
+    "answer": "Open 'Account Settings' > 'Notifications' to toggle order updates, shipping alerts, and promotional newsletters at any time.",
+    "category": "Account"
+  }
+]
+

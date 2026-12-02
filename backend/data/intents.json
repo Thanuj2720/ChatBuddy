@@ -1,0 +1,465 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "description": "Customer welcomes or greets the chatbot",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey there",
+        "Good morning",
+        "Good afternoon",
+        "Good evening",
+        "Greetings",
+        "Is anyone there?",
+        "Hey"
+      ],
+      "responses": [
+        "Hello! Welcome to our customer support. How can I assist you today?",
+        "Hi there! How may I help you with your account, order, or questions today?",
+        "Greetings! I'm your virtual customer support assistant. What can I do for you?"
+      ],
+      "suggested_questions": [
+        "How can I track my order?",
+        "What are your business hours?",
+        "What is your return policy?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "description": "Customer bids farewell",
+      "patterns": [
+        "Goodbye",
+        "Bye",
+        "See you later",
+        "Have a great day",
+        "Talk to you later",
+        "I'm leaving now",
+        "Catch you later"
+      ],
+      "responses": [
+        "Thank you for contacting customer support. Have a wonderful day!",
+        "Goodbye! Please feel free to reach out anytime if you need further assistance.",
+        "Take care! We hope to see you again soon."
+      ],
+      "suggested_questions": []
+    },
+    {
+      "tag": "thank_you",
+      "description": "Customer expressing gratitude",
+      "patterns": [
+        "Thank you",
+        "Thanks a lot",
+        "Thank you so much",
+        "I appreciate your help",
+        "That was very helpful",
+        "Thanks for the information",
+        "Much appreciated"
+      ],
+      "responses": [
+        "You're very welcome! Is there anything else I can assist you with today?",
+        "Happy to help! Let me know if you need anything else.",
+        "Glad I could be of assistance! Don't hesitate to ask if other questions arise."
+      ],
+      "suggested_questions": [
+        "How do I track my order?",
+        "How can I contact support?"
+      ]
+    },
+    {
+      "tag": "business_hours",
+      "description": "Inquiry about store or support operating hours",
+      "patterns": [
+        "What are your business hours?",
+        "What time do you open?",
+        "When do you close?",
+        "Are you open on weekends?",
+        "What are your working hours?",
+        "When is support available?",
+        "Are you open today?"
+      ],
+      "responses": [
+        "Our customer support team is available Monday through Friday from 8:00 AM to 8:00 PM EST, and Saturdays from 9:00 AM to 5:00 PM EST. Our automated chatbot is here 24/7!",
+        "We are open Monday to Friday, 8:00 AM – 8:00 PM EST, and Saturday, 9:00 AM – 5:00 PM EST. Online shopping and automated chat are available 24/7."
+      ],
+      "suggested_questions": [
+        "How can I contact support?",
+        "How long does delivery take?"
+      ]
+    },
+    {
+      "tag": "order_tracking",
+      "description": "Customer wants to track their package or delivery status",
+      "patterns": [
+        "How can I track my order?",
+        "Where is my order?",
+        "Track my package",
+        "Can I track my delivery?",
+        "What is the status of my order?",
+        "Where is my shipment?",
+        "Give me a tracking update",
+        "I want to track my shipment"
+      ],
+      "responses": [
+        "You can track your order in real time by visiting your Account Dashboard > 'My Orders' section, or by clicking the tracking link sent in your shipping confirmation email.",
+        "To track your order, please log into your account and view 'Order History'. You will find carrier tracking numbers and current transit status for all recent purchases."
+      ],
+      "suggested_questions": [
+        "My order hasn't arrived.",
+        "How long does delivery take?",
+        "Can I cancel my order?"
+      ]
+    },
+    {
+      "tag": "order_delayed",
+      "description": "Order hasn't arrived or is late",
+      "patterns": [
+        "My order hasn't arrived",
+        "My package is late",
+        "Why is my delivery taking so long?",
+        "Package not delivered",
+        "I have not received my order yet",
+        "My order is missing",
+        "Delivery delayed"
+      ],
+      "responses": [
+        "We sincerely apologize for the delay. Standard shipments occasionally encounter unforeseen transit delays. Please check the carrier link in your confirmation email. If the expected delivery date has passed by more than 48 hours, please escalate to human support so we can file an inquiry with the carrier.",
+        "I understand how frustrating delivery delays can be. Please verify your shipping address on the order details page. If tracking has not updated in 3 business days, please connect with a live agent to initiate a reshipment or refund."
+      ],
+      "suggested_questions": [
+        "How can I contact support?",
+        "Can I get a refund?",
+        "How can I track my order?"
+      ]
+    },
+    {
+      "tag": "cancel_order",
+      "description": "Customer wants to cancel a recently placed order",
+      "patterns": [
+        "How do I cancel my order?",
+        "I want to cancel my purchase",
+        "Can I cancel my order?",
+        "Cancel my latest order",
+        "Stop my order before it ships",
+        "Cancel order request",
+        "I made a mistake, cancel order"
+      ],
+      "responses": [
+        "Orders can be cancelled within 60 minutes of placement directly from your 'Order History' page by clicking 'Cancel Order'. If your order has already entered processing or shipped, it cannot be cancelled, but you can return it upon arrival for a full refund.",
+        "To cancel an order, navigate to 'My Orders' within 1 hour of placing the purchase. After fulfillment begins, cancellations are no longer possible, but our hassle-free 30-day return policy applies."
+      ],
+      "suggested_questions": [
+        "Can I get a refund?",
+        "What is your return policy?",
+        "How can I contact support?"
+      ]
+    },
+    {
+      "tag": "return_product",
+      "description": "Inquiry on how to return an item or return policy",
+      "patterns": [
+        "I want to return my product",
+        "What is your return policy?",
+        "How do I make a return?",
+        "Can I return an item I bought?",
+        "Return procedure",
+        "How many days do I have to return an item?",
+        "Return policy guidelines",
+        "Can I return opened products?"
+      ],
+      "responses": [
+        "We offer a 30-day return policy on items in original condition and packaging. Simply go to Account > 'Returns & Exchanges' to generate a prepaid return shipping label.",
+        "You can return any eligible product within 30 days of delivery. Head to the Returns Portal, input your order number and email, and print your prepaid return label."
+      ],
+      "suggested_questions": [
+        "Can I get a refund?",
+        "Who pays for return shipping?",
+        "How do I cancel my order?"
+      ]
+    },
+    {
+      "tag": "refund_request",
+      "description": "Customer asking for a refund or refund timeline",
+      "patterns": [
+        "Can I get a refund?",
+        "How long do refunds take?",
+        "When will I receive my money back?",
+        "I want my money refunded",
+        "Where is my refund?",
+        "Request a refund",
+        "Refund timeline and process"
+      ],
+      "responses": [
+        "Refunds are typically processed within 3 to 5 business days after our warehouse inspects the returned item. The funds will be credited to your original payment method within 5–10 business days depending on your bank.",
+        "Once an eligible cancellation or return is approved, refunds take 3-5 business days to process and appear on your original payment statement in 5-10 banking days."
+      ],
+      "suggested_questions": [
+        "I want to return my product.",
+        "What payment methods do you accept?",
+        "How can I contact support?"
+      ]
+    },
+    {
+      "tag": "shipping_time",
+      "description": "Questions regarding delivery times and shipping speed",
+      "patterns": [
+        "How long does delivery take?",
+        "What are your shipping times?",
+        "When will my package arrive?",
+        "How fast do you deliver?",
+        "Estimated delivery time",
+        "Do you have next day delivery?",
+        "Standard vs express shipping delivery time"
+      ],
+      "responses": [
+        "Standard delivery takes 3 to 5 business days within the continental US. Express shipping takes 1 to 2 business days. International shipping generally takes 7 to 14 business days.",
+        "We offer Standard (3–5 business days), Express (1–2 business days), and Next-Day delivery options at checkout. Orders placed before 1:00 PM EST ship the same business day."
+      ],
+      "suggested_questions": [
+        "How much does shipping cost?",
+        "Do you ship internationally?",
+        "How can I track my order?"
+      ]
+    },
+    {
+      "tag": "shipping_cost",
+      "description": "Questions regarding shipping fees and free delivery",
+      "patterns": [
+        "How much does shipping cost?",
+        "What are your delivery fees?",
+        "Do you offer free shipping?",
+        "Is shipping free over $50?",
+        "How much is express shipping?",
+        "Shipping charges"
+      ],
+      "responses": [
+        "We offer free standard shipping on all orders over $50 within the US! For orders under $50, flat-rate standard shipping is $4.99, and Express shipping is $14.99.",
+        "Standard shipping is free for all orders exceeding $50. Below $50, shipping is $4.99. Express 2-day delivery is available for $14.99 at checkout."
+      ],
+      "suggested_questions": [
+        "How long does delivery take?",
+        "Do you ship internationally?"
+      ]
+    },
+    {
+      "tag": "international_shipping",
+      "description": "Questions about worldwide or cross-border deliveries",
+      "patterns": [
+        "Do you ship internationally?",
+        "Can you ship to Canada?",
+        "Do you deliver outside the US?",
+        "International shipping rates",
+        "Worldwide delivery",
+        "Do you ship to Europe or Asia?"
+      ],
+      "responses": [
+        "Yes, we ship to over 60 countries worldwide! International shipping rates and estimated customs duties are automatically calculated during checkout based on destination.",
+        "We offer international shipping via DHL and FedEx. International delivery typically takes 7-14 business days, and customs/duties are clearly itemized at checkout."
+      ],
+      "suggested_questions": [
+        "How long does delivery take?",
+        "What payment methods do you accept?"
+      ]
+    },
+    {
+      "tag": "payment_methods",
+      "description": "Inquiry on accepted credit cards, wallets, or financing",
+      "patterns": [
+        "What payment methods do you accept?",
+        "Can I pay with PayPal?",
+        "Do you take Apple Pay?",
+        "Can I pay with credit card?",
+        "Do you accept cash on delivery?",
+        "What payment options do you support?",
+        "Can I use Google Pay or Klarna?"
+      ],
+      "responses": [
+        "We accept Visa, MasterCard, American Express, Discover, PayPal, Apple Pay, Google Pay, and Klarna buy-now-pay-later installments. We do not accept cash on delivery.",
+        "All major credit and debit cards (Visa, MC, Amex, Discover) are accepted, alongside digital wallets including Apple Pay, Google Pay, and PayPal."
+      ],
+      "suggested_questions": [
+        "My payment failed.",
+        "Can I get a refund?"
+      ]
+    },
+    {
+      "tag": "payment_failed",
+      "description": "Customer having trouble completing checkout or card decline",
+      "patterns": [
+        "My payment failed",
+        "Payment declined",
+        "Why won't my card go through?",
+        "Error during checkout payment",
+        "Transaction was rejected",
+        "Card error at checkout",
+        "Payment issue"
+      ],
+      "responses": [
+        "Payment declines are commonly caused by incorrect billing ZIP codes, CVV mismatches, or bank fraud prevention locks. Please verify your billing details match your card statement or try an alternative method like PayPal.",
+        "If your payment was rejected, please check your billing address and CVV. You may also contact your card issuer to authorize the transaction or switch to Apple Pay/PayPal."
+      ],
+      "suggested_questions": [
+        "What payment methods do you accept?",
+        "How can I contact support?"
+      ]
+    },
+    {
+      "tag": "password_reset",
+      "description": "Customer forgot password or wants to change credentials",
+      "patterns": [
+        "How can I reset my password?",
+        "I forgot my password",
+        "Change my password",
+        "Can't log in to my account",
+        "Reset password link not received",
+        "Password recovery",
+        "Unlock my account"
+      ],
+      "responses": [
+        "To reset your password, click 'Forgot Password?' on the Login page and enter your registered email. We will email you a secure one-click reset link valid for 60 minutes.",
+        "You can easily reset your password by going to the Login screen and selecting 'Forgot Password'. Follow the instructions sent to your inbox to establish a new password."
+      ],
+      "suggested_questions": [
+        "How do I update my profile?",
+        "How can I contact support?"
+      ]
+    },
+    {
+      "tag": "update_profile",
+      "description": "Customer wants to edit address, email, or account settings",
+      "patterns": [
+        "How do I update my profile?",
+        "Change my email address",
+        "Update shipping address",
+        "Edit account information",
+        "How can I change my phone number?",
+        "Update user settings"
+      ],
+      "responses": [
+        "You can update your personal details, email, and saved shipping addresses at any time by visiting Account > 'Settings' > 'Profile'.",
+        "Log into your account and navigate to Profile Settings. From there, you can edit your name, contact phone number, email address, and default shipping locations."
+      ],
+      "suggested_questions": [
+        "How can I reset my password?",
+        "How do I cancel my order?"
+      ]
+    },
+    {
+      "tag": "product_availability",
+      "description": "Questions about out-of-stock items, restocking, or pre-orders",
+      "patterns": [
+        "When will an item be back in stock?",
+        "Is this product available?",
+        "Do you restock sold out items?",
+        "How do I get notified when back in stock?",
+        "Out of stock inquiry",
+        "Can I pre-order out of stock items?"
+      ],
+      "responses": [
+        "Popular items are typically restocked within 2 to 3 weeks. You can click 'Notify Me When Available' on any product page to receive an instant email the moment it is back in stock.",
+        "If a product shows 'Out of Stock', sign up on the product page with your email to get immediate notification as soon as fresh inventory arrives at our warehouse."
+      ],
+      "suggested_questions": [
+        "What are your business hours?",
+        "How long does delivery take?"
+      ]
+    },
+    {
+      "tag": "warranty_and_repairs",
+      "description": "Inquiries regarding product warranties, damage claims, and replacements",
+      "patterns": [
+        "Do products come with a warranty?",
+        "What is the warranty period?",
+        "My item arrived damaged",
+        "Defective product claim",
+        "How do I claim warranty?",
+        "Can I get a replacement for a broken item?"
+      ],
+      "responses": [
+        "All products include a standard 1-year manufacturer warranty against defects in materials and craftsmanship. If your item arrived damaged, please file a claim with photos within 7 days of delivery.",
+        "Our products are protected by a comprehensive 12-month warranty. If you received a defective item, please reach out to customer support with your order number and photos for an immediate replacement."
+      ],
+      "suggested_questions": [
+        "How can I contact support?",
+        "I want to return my product."
+      ]
+    },
+    {
+      "tag": "contact_support",
+      "description": "Customer asking to reach a human agent or support channels",
+      "patterns": [
+        "How can I contact support?",
+        "Can I speak with a human?",
+        "I want to talk to an agent",
+        "Customer service phone number",
+        "Support email address",
+        "Connect me to a real person",
+        "Escalate to human support",
+        "Live representative please"
+      ],
+      "responses": [
+        "You can reach our human support team directly via email at support@chatbuddy.example.com or by calling 1-800-555-CHAT (Mon–Fri, 8 AM–8 PM EST). You can also click the 'Escalate to Agent' button right here in the chat!",
+        "Our support specialists are ready to help! You can escalate this chat directly to human support using the button below, or email support@chatbuddy.example.com."
+      ],
+      "suggested_questions": [
+        "What are your business hours?",
+        "How can I track my order?"
+      ]
+    },
+    {
+      "tag": "complaint",
+      "description": "Customer expressing dissatisfaction or lodging a formal grievance",
+      "patterns": [
+        "I want to make a complaint",
+        "This service is terrible",
+        "I am very unhappy with my order",
+        "I want to complain to management",
+        "Awful customer experience",
+        "This is unacceptable"
+      ],
+      "responses": [
+        "We are truly sorry to hear that your experience did not meet expectations. Customer satisfaction is our highest priority. Would you like me to connect you directly with a senior support supervisor right away?",
+        "I sincerely apologize for the frustration. We take feedback very seriously. Please let me escalate this conversation immediately to our dedicated customer relations team."
+      ],
+      "suggested_questions": [
+        "How can I contact support?",
+        "Can I get a refund?"
+      ]
+    },
+    {
+      "tag": "discounts_promotions",
+      "description": "Questions about coupon codes, promotional sales, and discounts",
+      "patterns": [
+        "Do you have any discount codes?",
+        "Are there any coupons available?",
+        "How do I apply a promo code?",
+        "Do you offer student discounts?",
+        "Current sales and promotions",
+        "Where can I find deals?"
+      ],
+      "responses": [
+        "You can find active promotions on our homepage banner or by subscribing to our newsletter for 15% off your first purchase! Promo codes can be applied in the cart prior to payment.",
+        "We offer a 10% student and military discount through verification at checkout, plus seasonal flash sales. Enter any valid promotional code in the coupon field during checkout."
+      ],
+      "suggested_questions": [
+        "What payment methods do you accept?",
+        "Do you offer free shipping?"
+      ]
+    }
+  ],
+  "fallback": {
+    "tag": "fallback",
+    "responses": [
+      "I'm not completely sure I understood that. Could you please rephrase your question or select one of the suggested topics below?",
+      "I don't have enough information to answer that accurately. Would you like to rephrase or speak directly with our human support team?",
+      "I'm still learning and didn't quite catch that. You can try asking about orders, returns, shipping, or click 'Contact Support' to talk with an agent."
+    ],
+    "suggested_questions": [
+      "How can I track my order?",
+      "I want to return my product.",
+      "What are your business hours?",
+      "How can I contact support?"
+    ]
+  }
+}
+
