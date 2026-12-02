@@ -2,12 +2,12 @@ import apiClient from './apiClient';
 
 export const knowledgeApi = {
   getStatus: async () => {
-    const response = await apiClient.get('/knowledge/status');
+    const response = await apiClient.get('/api/knowledge/status');
     return response.data;
   },
 
   getDocuments: async () => {
-    const response = await apiClient.get('/knowledge/documents');
+    const response = await apiClient.get('/api/knowledge/documents');
     return response.data;
   },
 
@@ -17,14 +17,14 @@ export const knowledgeApi = {
     if (title) {
       formData.append('title', title);
     }
-    const response = await apiClient.post('/knowledge/upload', formData, {
+    const response = await apiClient.post('/api/knowledge/upload', formData, {
       headers: { 'Content-Type': 'multipart/form-data' },
     });
     return response.data;
   },
 
   ingestUrl: async (url, title = '') => {
-    const response = await apiClient.post('/knowledge/url', {
+    const response = await apiClient.post('/api/knowledge/url', {
       url,
       title: title || null,
     });
@@ -32,21 +32,21 @@ export const knowledgeApi = {
   },
 
   ingestText: async (title, content) => {
-    const response = await apiClient.post('/knowledge/text', { title, content });
+    const response = await apiClient.post('/api/knowledge/text', { title, content });
     return response.data;
   },
 
   deleteDocument: async (docId) => {
-    await apiClient.delete(`/knowledge/documents/${docId}`);
+    await apiClient.delete(`/api/knowledge/documents/${docId}`);
   },
 
   updateLlmConfig: async (payload) => {
-    const response = await apiClient.post('/knowledge/llm-config', payload);
+    const response = await apiClient.post('/api/knowledge/llm-config', payload);
     return response.data;
   },
 
   testLlmConnection: async () => {
-    const response = await apiClient.post('/knowledge/llm-test');
+    const response = await apiClient.post('/api/knowledge/llm-test');
     return response.data;
   },
 };

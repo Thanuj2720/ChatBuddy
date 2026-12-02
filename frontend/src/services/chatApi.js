@@ -6,26 +6,26 @@ export const chatApi = {
       message,
       ...(conversationId ? { conversation_id: conversationId } : {}),
     };
-    const response = await apiClient.post('/chat/message', payload);
+    const response = await apiClient.post('/api/chat/message', payload);
     return response.data;
   },
 
   getConversations: async () => {
-    const response = await apiClient.get('/chat/conversations');
+    const response = await apiClient.get('/api/chat/conversations');
     return response.data;
   },
 
   getConversation: async (conversationId) => {
-    const response = await apiClient.get(`/chat/conversations/${conversationId}`);
+    const response = await apiClient.get(`/api/chat/conversations/${conversationId}`);
     return response.data;
   },
 
   deleteConversation: async (conversationId) => {
-    await apiClient.delete(`/chat/conversations/${conversationId}`);
+    await apiClient.delete(`/api/chat/conversations/${conversationId}`);
   },
 
   escalate: async (conversationId, reason, notes = null) => {
-    const response = await apiClient.post('/chat/escalate', {
+    const response = await apiClient.post('/api/chat/escalate', {
       conversation_id: conversationId,
       reason,
       notes,
